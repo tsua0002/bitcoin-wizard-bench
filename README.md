@@ -1,6 +1,8 @@
-# Bitcoin Reasoning Benchmark
+# Bitcoin Wizard Benchmark
 
 A benchmark for evaluating how well LLM-based systems reason about Bitcoin: the protocol, its scripts, its history, and its chain.
+
+Named after the #bitcoin-wizards IRC channel, where much of the design reasoning this benchmark measures originally happened, and after alexwaltz's framing on the Delving thread: the goal is to test whether a system is a bona fide Bitcoin Wizard.
 
 Origin: [A Bitcoin-native LLM: dataset, architecture and open questions](https://delvingbitcoin.org/t/a-bitcoin-native-llm-dataset-architecture-and-open-questions/2550) (Delving Bitcoin).
 
