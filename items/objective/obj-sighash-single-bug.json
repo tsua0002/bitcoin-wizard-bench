@@ -1,0 +1,11 @@
+{
+  "id": "obj-sighash-single-bug",
+  "tier": "objective",
+  "category": "sighash",
+  "prompt": "In a legacy (pre-segwit) transaction, an input is signed with SIGHASH_SINGLE but its input index is greater than or equal to the number of outputs. What is actually signed, and why is this a security concern?",
+  "context": "",
+  "expected": "Due to a long-standing consensus-preserved bug in the legacy signature hashing code, the sighash in that case is the constant 1 (0x0100...00). Any signature over that constant validates for any such input, so a signature can be replayed. BIP143 fixed this for segwit inputs; the legacy behavior remains consensus.",
+  "verification": { "method": "manual", "reference": "Legacy SignatureHash() behavior, documented in BIP143 rationale" },
+  "curation_status": "needs-review",
+  "sources": ["BIP143 (motivation)", "bitcoin/bitcoin src/script/interpreter.cpp"]
+}

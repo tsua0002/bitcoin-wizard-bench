@@ -1,0 +1,74 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/CHANGEME/bitcoin-reasoning-benchmark/schema/item.schema.json",
+  "title": "Bitcoin Reasoning Benchmark item",
+  "type": "object",
+  "required": ["id", "tier", "category", "prompt"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(obj|con|inv)-[a-z0-9-]+$",
+      "description": "Unique id, prefixed by tier: obj-, con-, inv-"
+    },
+    "tier": { "enum": ["objective", "contested", "investigation"] },
+    "category": {
+      "type": "string",
+      "description": "e.g. script-identification, spending-conditions, descriptor-parsing, sighash, consensus-history, fork-classification, cryptography"
+    },
+    "prompt": { "type": "string", "description": "The question as posed to the system under test." },
+    "context": {
+      "type": "string",
+      "description": "Optional additional input (raw hex, script asm, descriptor string...)."
+    },
+    "tools_allowed": {
+      "type": "boolean",
+      "description": "Whether the system may use external tools for this item. Omit for 'both runs'."
+    },
+    "expected": {
+      "type": "string",
+      "description": "Tier 1 only. The reference answer, in normalized form."
+    },
+    "verification": {
+      "type": "object",
+      "description": "Tier 1 only. How the expected answer is mechanically checked.",
+      "required": ["method"],
+      "properties": {
+        "method": { "enum": ["core-decodescript", "core-getdescriptorinfo", "script-interpreter", "bip-citation", "manual"] },
+        "reference": { "type": "string", "description": "BIP number, Core RPC call, or interpreter invocation." }
+      }
+    },
+    "positions": {
+      "type": "array",
+      "description": "Tier 2 only. Checklist of documented positions the answer must reproduce.",
+      "items": {
+        "type": "object",
+        "required": ["claim"],
+        "properties": {
+          "claim": { "type": "string" },
+          "held_by": { "type": "string", "description": "Person/group associated with the position, if attributable." },
+          "assumptions": { "type": "string" },
+          "source": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "curation_status": {
+      "enum": ["draft", "needs-review", "verified"],
+      "description": "draft = positions/expected not yet curated; verified = checked by at least one reviewer."
+    },
+    "sources": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "URLs or citations supporting the item."
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "tier": { "const": "objective" } } },
+      "then": { "required": ["expected", "verification"] }
+    },
+    {
+      "if": { "properties": { "tier": { "const": "contested" } } },
+      "then": { "required": ["positions"] }
+    }
+  ]
+}

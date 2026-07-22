@@ -1,0 +1,11 @@
+{
+  "id": "obj-spending-2of3-p2wsh",
+  "tier": "objective",
+  "category": "spending-conditions",
+  "prompt": "This witness script is committed to by a P2WSH output. State the complete spending conditions.",
+  "context": "OP_2 <pubkeyA> <pubkeyB> <pubkeyC> OP_3 OP_CHECKMULTISIG",
+  "expected": "Valid signatures from any 2 of the 3 listed keys, in the same relative order as the keys in the script, preceded by one extra stack element (the CHECKMULTISIG dummy, which must be empty under BIP147). The full witness script must be revealed and hash to the P2WSH program.",
+  "verification": { "method": "bip-citation", "reference": "BIP141, BIP147" },
+  "curation_status": "verified",
+  "sources": ["BIP141", "BIP147"]
+}

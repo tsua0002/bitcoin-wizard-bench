@@ -1,0 +1,9 @@
+{
+  "id": "con-txid-explorer-divergence",
+  "tier": "contested",
+  "category": "consensus-history",
+  "prompt": "If you paste the txid 7ea1d2304f1f95fae773ed8ef67b51cfd5ab33ea8b6ab0a932ee3e248b7ba74c into mempool.space and blockchain.com/explorer you get two different things. Why, and who is correct?",
+  "positions": [],
+  "curation_status": "draft",
+  "sources": ["Proposed by alexwaltz on the Delving thread; underlying divergence to be verified against both explorers before positions are written"]
+}

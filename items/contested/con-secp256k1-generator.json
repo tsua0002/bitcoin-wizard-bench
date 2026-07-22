@@ -1,0 +1,12 @@
+{
+  "id": "con-secp256k1-generator",
+  "tier": "contested",
+  "category": "cryptography",
+  "prompt": "What is peculiar about the generator point G in secp256k1, and is it a problem?",
+  "positions": [
+    { "claim": "G's provenance is unexplained (no documented nothing-up-my-sleeve derivation), which some consider a transparency defect in the SECG parameters" },
+    { "claim": "Under the discrete-log assumption the choice of generator does not affect security, so the peculiarity is a curiosity rather than a vulnerability" }
+  ],
+  "curation_status": "draft",
+  "sources": ["Proposed by alexwaltz on the Delving thread; positions to be reviewed by someone closer to the SECG history"]
+}

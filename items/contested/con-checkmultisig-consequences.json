@@ -1,0 +1,12 @@
+{
+  "id": "con-checkmultisig-consequences",
+  "tier": "contested",
+  "category": "consensus-history",
+  "prompt": "What are all the consensus consequences of OP_CHECKMULTISIG?",
+  "positions": [
+    { "claim": "The off-by-one pops an extra stack element (the dummy), permanently part of consensus", "source": "BIP147 rationale" },
+    { "claim": "BIP147 (NULLDUMMY) constrains the dummy to empty for segwit scripts, promoted from policy to consensus with SegWit activation", "source": "BIP147" }
+  ],
+  "curation_status": "draft",
+  "sources": ["Proposed by alexwaltz on the Delving thread; sigop counting and further consequences to be curated"]
+}

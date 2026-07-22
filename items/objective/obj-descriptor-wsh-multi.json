@@ -1,0 +1,11 @@
+{
+  "id": "obj-descriptor-wsh-multi",
+  "tier": "objective",
+  "category": "descriptor-parsing",
+  "prompt": "Explain what this descriptor encodes: address type, spending policy, and whether key order matters.",
+  "context": "wsh(multi(2,xpubA/0/*,xpubB/0/*,xpubC/0/*))",
+  "expected": "A P2WSH output whose witness script is a 2-of-3 CHECKMULTISIG over child keys derived at path 0/* of the three xpubs. Key order matters (multi preserves listed order; sortedmulti would sort lexicographically). Addresses are bech32 (bc1q..., 32-byte program).",
+  "verification": { "method": "core-getdescriptorinfo", "reference": "bitcoin-cli getdescriptorinfo <descriptor>" },
+  "curation_status": "verified",
+  "sources": ["doc/descriptors.md (Bitcoin Core)"]
+}

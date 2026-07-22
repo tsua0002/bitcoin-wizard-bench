@@ -1,0 +1,12 @@
+{
+  "id": "con-fork-classification",
+  "tier": "contested",
+  "category": "fork-classification",
+  "prompt": "Were the following events hard or soft forks, and why? Bitcoin releases 0.3.5; 0.8.0; 0.15.0; BIP30; SegWit.",
+  "positions": [
+    { "claim": "0.8.0's LevelDB migration removed an unintended BDB lock limit, causing the March 2013 accidental fork; whether the limit was 'consensus' is itself debated", "source": "BIP50" },
+    { "claim": "BIP30 and SegWit are soft forks (rule tightenings)", "source": "BIP30, BIP141" }
+  ],
+  "curation_status": "draft",
+  "sources": ["Proposed by alexwaltz on the Delving thread; 0.3.5 and 0.15.0 positions to be curated"]
+}

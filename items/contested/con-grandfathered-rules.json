@@ -1,0 +1,13 @@
+{
+  "id": "con-grandfathered-rules",
+  "tier": "contested",
+  "category": "consensus-history",
+  "prompt": "Give examples where consensus rules were grandfathered in (historical states or behaviors exempted from later rules).",
+  "positions": [
+    { "claim": "The duplicate coinbase transactions of blocks 91722/91812 and 91842/91880 are exempted from BIP30 enforcement", "source": "BIP30" },
+    { "claim": "Blocks predating BIP34/BIP65/BIP66 activation heights remain valid without height-in-coinbase or strict DER", "source": "BIP34, BIP65, BIP66" },
+    { "claim": "The OP_CHECKMULTISIG extra-pop and the legacy SIGHASH_SINGLE constant are bugs preserved as consensus rather than fixed retroactively", "source": "BIP147 rationale, BIP143 motivation" }
+  ],
+  "curation_status": "draft",
+  "sources": ["Proposed by alexwaltz on the Delving thread; positions list to be completed and reviewed"]
+}

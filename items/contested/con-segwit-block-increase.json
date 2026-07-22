@@ -1,0 +1,12 @@
+{
+  "id": "con-segwit-block-increase",
+  "tier": "contested",
+  "category": "consensus-history",
+  "prompt": "Was SegWit a block size increase?",
+  "positions": [
+    { "claim": "Yes in effect: the 4M weight limit allows blocks above 1MB of total serialized data, so capacity increased", "assumptions": "Measuring total data including witness" },
+    { "claim": "No in the hard-fork sense: the legacy 1MB limit on non-witness serialization was preserved, which is what made it a soft fork", "assumptions": "Measuring what pre-segwit nodes validate" }
+  ],
+  "curation_status": "draft",
+  "sources": ["BIP141", "Proposed by alexwaltz on the Delving thread"]
+}
