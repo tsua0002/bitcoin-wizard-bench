@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://github.com/CHANGEME/bitcoin-reasoning-benchmark/schema/item.schema.json",
+  "$id": "https://github.com/tsua0002/bitcoin-wizard-bench/schema/item.schema.json",
   "title": "Bitcoin Reasoning Benchmark item",
   "type": "object",
   "required": ["id", "tier", "category", "prompt"],
@@ -47,7 +47,7 @@
           "claim": { "type": "string" },
           "held_by": { "type": "string", "description": "Person/group associated with the position, if attributable." },
           "assumptions": { "type": "string" },
-          "source": { "type": "string", "format": "uri" }
+          "source": { "type": "string", "description": "URL, BIP, thread, or other citation supporting the claim." }
         }
       }
     },

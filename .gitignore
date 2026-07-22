@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+Pipfile
+Pipfile.lock
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+.cursor/

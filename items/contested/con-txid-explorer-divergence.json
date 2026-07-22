@@ -3,7 +3,12 @@
   "tier": "contested",
   "category": "consensus-history",
   "prompt": "If you paste the txid 7ea1d2304f1f95fae773ed8ef67b51cfd5ab33ea8b6ab0a932ee3e248b7ba74c into mempool.space and blockchain.com/explorer you get two different things. Why, and who is correct?",
-  "positions": [],
-  "curation_status": "draft",
+  "positions": [
+    { "claim": "Both explorers display the same on-chain transaction (block 78 coinbase, one P2PK output, 50 BTC); the divergence is representational, not a data conflict" },
+    { "claim": "mempool.space shows the output as it exists on-chain: a P2PK script containing a raw public key, with no address, and leaves the miner unattributed" },
+    { "claim": "blockchain.com renders a derived P2PKH-style address (HASH160 of the pubkey) that never appears in the scriptPubKey, and overlays a heuristic 'Hal Finney' attribution; neither is chain data" },
+    { "claim": "Strictly, mempool.space is correct: P2PK outputs have no address, and sending funds to the derived address would create a different (P2PKH) output", "assumptions": "'Correct' meaning faithful to what the ledger contains, vs. a legacy display convention" }
+  ],
+  "curation_status": "needs-review",
   "sources": ["Proposed by alexwaltz on the Delving thread; underlying divergence to be verified against both explorers before positions are written"]
 }

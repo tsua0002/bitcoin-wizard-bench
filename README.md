@@ -1,5 +1,7 @@
 # Bitcoin Reasoning Benchmark
 
+[![Validate](https://github.com/tsua0002/bitcoin-wizard-bench/actions/workflows/validate.yml/badge.svg)](https://github.com/tsua0002/bitcoin-wizard-bench/actions/workflows/validate.yml)
+
 A benchmark for evaluating how well LLM-based systems reason about Bitcoin: the protocol, its scripts, its history, and its chain.
 
 Origin: [A Bitcoin-native LLM: dataset, architecture and open questions](https://delvingbitcoin.org/t/a-bitcoin-native-llm-dataset-architecture-and-open-questions/2550) (Delving Bitcoin).
@@ -9,7 +11,7 @@ Origin: [A Bitcoin-native LLM: dataset, architecture and open questions](https:/
 ## Structure: three tiers
 
 ### Tier 1 — Objective
-Tasks with a mechanically verifiable ground truth: script type identification, spending condition analysis, descriptor parsing, sighash semantics. Every item's expected answer can be checked against Bitcoin Core (`decodescript`, `getdescriptorinfo`), a script interpreter, or an explicit BIP citation.
+Tasks with a mechanically verifiable ground truth: script type identification, spending condition analysis, descriptor parsing, sighash semantics. Every item's expected answer can be checked against Bitcoin Core (`decodescript`, `getdescriptorinfo`), a script interpreter, an explicit BIP citation, or a documented manual reference.
 
 Seed sources: hand-curated items, plus (code, critique, resolution) triples extracted from the [bitcoin/bitcoin PR review dump](https://github.com/bitcoin-data/github-metadata-backup-bitcoin-bitcoin) (review comments carry `diff_hunk`, `path`, `commit_id` and reply threading across the full 2014–2026 history).
 
@@ -43,4 +45,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). The bottleneck is item curation, not inf
 
 ## License
 
-MIT for code, CC-BY-4.0 for benchmark items.
+[MIT](LICENSE) for code, [CC-BY-4.0](LICENSE-ITEMS) for benchmark items.
