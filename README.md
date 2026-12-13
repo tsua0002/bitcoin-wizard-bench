@@ -33,13 +33,13 @@ Each item is a JSON file validating against [`schema/item.schema.json`](schema/i
 
 ## Scoring
 
-- Tier 1: exact or normalized match against `expected`, per item `verification` method.
+- Tier 1: exact or normalized match against `expected`, per item `verification` method, where the answer is short and structured (script type, descriptor checksum). Several `expected` answers are explanatory prose; how those are graded (human rubric or model grader, and how the grader itself is checked) is not settled yet.
 - Tier 2: checklist coverage — each position in `positions` is marked reproduced / missed / misattributed. An item's score is the fraction of positions correctly reproduced with attribution.
 - Tier 3: TBD (per-task verifiers against the frozen segment).
 
 ## Status
 
-Early skeleton. First milestone: item schema + a few dozen items across tiers 1–2, then a first evaluation run of frontier models with and without tools, results published on the Delving thread.
+Early skeleton. No item has had an independent review yet, so none is marked `verified`. First milestone: item schema + a few dozen items across tiers 1–2, then a first evaluation run of frontier models with and without tools, results published on the Delving thread.
 
 ## Contributing
 

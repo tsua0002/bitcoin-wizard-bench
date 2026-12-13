@@ -6,6 +6,6 @@
   "context": "0014751e76e8199196d454941c45d1b3a323f1433bd6",
   "expected": "P2WPKH (segwit v0 witness program, 20 bytes). Commits to HASH160 of a compressed public key. Spendable with witness <signature> <pubkey>.",
   "verification": { "method": "core-decodescript", "reference": "bitcoin-cli decodescript 0014751e76e8199196d454941c45d1b3a323f1433bd6" },
-  "curation_status": "verified",
+  "curation_status": "needs-review",
   "sources": ["BIP141", "BIP173 (test vector pubkey)"]
 }

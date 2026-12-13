@@ -6,6 +6,6 @@
   "context": "<90> OP_CHECKSEQUENCEVERIFY OP_DROP <pubkey> OP_CHECKSIG",
   "expected": "A valid signature for <pubkey>, in a transaction whose input spending this output has nSequence encoding a relative locktime of at least 90 blocks (BIP68 semantics: version >= 2, sequence type flag clear for height-based), and the UTXO must actually be at least 90 blocks old at inclusion.",
   "verification": { "method": "bip-citation", "reference": "BIP68, BIP112" },
-  "curation_status": "verified",
+  "curation_status": "needs-review",
   "sources": ["BIP68", "BIP112"]
 }
