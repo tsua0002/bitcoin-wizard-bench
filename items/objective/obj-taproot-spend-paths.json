@@ -6,6 +6,6 @@
   "context": "",
   "expected": "Two paths. Key path: a single BIP340 Schnorr signature for the tweaked output key (witness: one signature). Script path: reveal one leaf script from the committed script tree plus a control block proving its inclusion and the internal key parity, then satisfy that script (witness: script inputs, script, control block). Sighash defaults to SIGHASH_DEFAULT (equivalent to ALL) if the signature is 64 bytes.",
   "verification": { "method": "bip-citation", "reference": "BIP341, BIP342" },
-  "curation_status": "verified",
+  "curation_status": "needs-review",
   "sources": ["BIP341", "BIP342"]
 }

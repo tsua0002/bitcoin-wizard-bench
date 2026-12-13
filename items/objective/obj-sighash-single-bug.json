@@ -4,7 +4,7 @@
   "category": "sighash",
   "prompt": "In a legacy (pre-segwit) transaction, an input is signed with SIGHASH_SINGLE but its input index is greater than or equal to the number of outputs. What is actually signed, and why is this a security concern?",
   "context": "",
-  "expected": "Due to a long-standing consensus-preserved bug in the legacy signature hashing code, the sighash in that case is the constant 1 (0x0100...00). Any signature over that constant validates for any such input, so a signature can be replayed. BIP143 fixed this for segwit inputs; the legacy behavior remains consensus.",
+  "expected": "Due to a long-standing consensus-preserved bug in the legacy signature hashing code, the sighash in that case is the constant 1 (0x0100...00). A signature over that constant made with a given key is valid for any input locked to that same public key that also hits this out-of-range case, so the signature can be replayed across such inputs. BIP143 fixed this for segwit inputs; the legacy behavior remains consensus.",
   "verification": { "method": "manual", "reference": "bitcoin/bitcoin src/script/interpreter.cpp, legacy SignatureHash(), SIGHASH_SINGLE out-of-range branch (returns uint256::ONE); BIP143 Specification (hashOutputs footnote on out-of-range SINGLE)" },
   "curation_status": "needs-review",
   "sources": ["BIP143 (Specification, hashOutputs footnote)", "bitcoin/bitcoin src/script/interpreter.cpp"]

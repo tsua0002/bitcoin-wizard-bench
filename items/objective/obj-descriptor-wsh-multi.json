@@ -6,6 +6,6 @@
   "context": "wsh(multi(2,xpubA/0/*,xpubB/0/*,xpubC/0/*))",
   "expected": "A P2WSH output whose witness script is a 2-of-3 CHECKMULTISIG over child keys derived at path 0/* of the three xpubs. Key order matters (multi preserves listed order; sortedmulti would sort lexicographically). Addresses are bech32 (bc1q..., 32-byte program).",
   "verification": { "method": "core-getdescriptorinfo", "reference": "bitcoin-cli getdescriptorinfo <descriptor>" },
-  "curation_status": "verified",
+  "curation_status": "needs-review",
   "sources": ["doc/descriptors.md (Bitcoin Core)"]
 }
